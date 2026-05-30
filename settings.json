@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "play_pistonmc.aternos.me",
+    "port": 49409,
     "version": "1.20.1",
     "try-creative": false
   },
