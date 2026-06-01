@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "play_pistonmc.aternos.me",
-    "port": 49409,
+    "ip": "play_pistonsmp.aternos.me",
+    "port": 36970,
     "version": "1.20.1",
     "try-creative": false
   },
